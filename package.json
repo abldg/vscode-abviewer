@@ -3,7 +3,7 @@
 	"displayName": "Office Viewer",
 	"description": "View word, excel, powerpoint files and using WYSIWYG editor for markdown.",
 	"version": "4.2.2",
-	"publisher": "cweijan",
+	"publisher": "abldg",
 	"icon": "image/logo.png",
 	"engines": {
 		"vscode": "^1.64.0"
@@ -360,7 +360,7 @@
 		},
 		"customEditors": [
 			{
-				"viewType": "cweijan.officeViewer",
+				"viewType": "abldg.officeViewer",
 				"displayName": "Office Viewer",
 				"selector": [
 					{
@@ -450,7 +450,7 @@
 				]
 			},
 			{
-				"viewType": "cweijan.archiveViewer",
+				"viewType": "abldg.archiveViewer",
 				"displayName": "Archive Viewer",
 				"selector": [
 					{
@@ -486,7 +486,7 @@
 				]
 			},
 			{
-				"viewType": "cweijan.imageViewer",
+				"viewType": "abldg.imageViewer",
 				"displayName": "Image Preview (Office Viewer)",
 				"priority": "option",
 				"selector": [
@@ -529,7 +529,7 @@
 				]
 			},
 			{
-				"viewType": "cweijan.markdownViewer",
+				"viewType": "abldg.markdownViewer",
 				"displayName": "Markdown Editor",
 				"selector": [
 					{
@@ -553,7 +553,7 @@
 				]
 			},
 			{
-				"viewType": "cweijan.htmlViewer",
+				"viewType": "abldg.htmlViewer",
 				"displayName": "Html Viewer",
 				"priority": "option",
 				"selector": [
@@ -569,7 +569,7 @@
 				]
 			},
 			{
-				"viewType": "cweijan.parquetViewer",
+				"viewType": "abldg.parquetViewer",
 				"displayName": "Parquet Viewer",
 				"priority": "option",
 				"selector": [
@@ -579,7 +579,7 @@
 				]
 			},
 			{
-				"viewType": "cweijan.classViewer",
+				"viewType": "abldg.classViewer",
 				"displayName": "Java Decompiler",
 				"selector": [
 					{

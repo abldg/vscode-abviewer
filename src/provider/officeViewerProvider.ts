@@ -18,10 +18,10 @@ export class OfficeViewerProvider implements vscode.CustomReadonlyEditorProvider
 
 	bindCustomEditors(viewOption: { webviewOptions: vscode.WebviewPanelOptions }) {
 		return [
-			vscode.window.registerCustomEditorProvider('cweijan.officeViewer', this, viewOption),
-			vscode.window.registerCustomEditorProvider('cweijan.htmlViewer', this, viewOption),
-			vscode.window.registerCustomEditorProvider('cweijan.imageViewer', this, viewOption),
-			vscode.window.registerCustomEditorProvider('cweijan.parquetViewer', this, viewOption),
+			vscode.window.registerCustomEditorProvider('abldg.officeViewer', this, viewOption),
+			vscode.window.registerCustomEditorProvider('abldg.htmlViewer', this, viewOption),
+			vscode.window.registerCustomEditorProvider('abldg.imageViewer', this, viewOption),
+			vscode.window.registerCustomEditorProvider('abldg.parquetViewer', this, viewOption),
 		];
 	}
 
