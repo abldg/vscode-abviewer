@@ -171,8 +171,6 @@ export default function Word() {
                         }}
                         onSave={emitSave}
                     />
-                    <footer className="word-sponsor-footer">
-                    </footer>
                 </>
             )}
         </div>

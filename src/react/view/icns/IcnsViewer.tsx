@@ -60,8 +60,6 @@ export default function IcnsViewer() {
                                 </div>
                             ))}
                         </div>
-                        <div className="icns-sider-bottom">
-                        </div>
                     </div>
                 </Sider>
                 <Content className="icns-main">

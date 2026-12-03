@@ -446,8 +446,6 @@ function SvgViewerInner() {
                     </div>
                 </div>
             )}
-            <footer className="svg-viewer__sponsor-footer">
-            </footer>
         </div>
     );
 }

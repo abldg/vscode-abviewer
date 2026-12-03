@@ -132,8 +132,6 @@ export default function FontViewer() {
                     </Card>
                 </div>
 
-                <div className="sidebar-bottom">
-                </div>
             </Flex>
         </Flex>
     )

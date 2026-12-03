@@ -110,8 +110,6 @@ export default function PsdViewer() {
                                 />
                             ))}
                         </div>
-                        <div className="psd-sider-bottom">
-                        </div>
                     </div>
                 </Sider>
                 <Content className="psd-main">

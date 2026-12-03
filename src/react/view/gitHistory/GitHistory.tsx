@@ -84,8 +84,6 @@ function GitHistoryBottomBar({ commitCount = 0 }: { commitCount?: number }) {
                     Showing {commitCount} commits
                 </span>
             )}
-            <div className="git-graph-bottom-bar-sponsor">
-            </div>
         </footer>
     );
 }

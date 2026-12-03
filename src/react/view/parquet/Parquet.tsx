@@ -419,8 +419,6 @@ function ParquetViewer() {
                     ) : null}
                 </main>
             </div>
-            <div className="parquet-viewer__corner-actions">
-            </div>
         </div>
     );
 }
