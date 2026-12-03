@@ -5,7 +5,6 @@ import { createPortal } from "react-dom";
 import { handler, vscodeApi } from "../../util/vscode.ts";
 import { isVscodeEditorDark, observeVscodeThemeChange } from "../../util/vscodeTheme.ts";
 import { loadOfficeBuffer } from "../../util/loadOfficeContent.ts";
-import SponsorBar from '../components/SponsorBar';
 import './Excel.less';
 import { MIN_VIEW_COLS, MIN_VIEW_ROWS } from "./excel_meta.ts";
 import { detectCsvEncoding } from "./csvEncoding.ts";
@@ -537,7 +536,6 @@ function ExcelViewer() {
             )}
             {!loading && !loadError && bottombarEl && createPortal(
                 <div className="excel-bottombar-sponsor">
-                    <SponsorBar placement="right" />
                 </div>,
                 bottombarEl,
             )}
