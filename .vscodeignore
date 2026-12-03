@@ -24,4 +24,10 @@ bun.lock
 yarn.lock
 pnpm-lock.yaml
 pnpm-workspace.yaml
+.github/**
+docs/**
+changelog.md
+shortcut.md
+README-CN.md
+README-TW.md
 !package.nls*.json
