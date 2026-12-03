@@ -72,8 +72,8 @@ Office Viewer 內建完整的 Git 歷史工作區，讓你無需離開 VS Code �
 ### 快速開始
 
 ```bash
-git clone https://github.com/cweijan/vscode-office.git
-cd vscode-office
+git clone https://github.com/abldg/vscode-abviewer.git
+cd vscode-abviewer
 npm install
 ```
 

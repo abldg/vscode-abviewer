@@ -72,8 +72,8 @@ Shortcuts: Based on [shortcut.md](shortcut.md), plus:
 ### Getting started
 
 ```bash
-git clone https://github.com/cweijan/vscode-office.git
-cd vscode-office
+git clone https://github.com/abldg/vscode-abviewer.git
+cd vscode-abviewer
 npm install
 ```
 
