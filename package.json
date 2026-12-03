@@ -804,7 +804,7 @@
 		"dev:web": "OFFICE_EXTENSION_TARGET=web vite --mode=development",
 		"lint:fix": "eslint \"src/**/*.{ts,tsx}\" --fix",
 		"build": "vite build --mode=production",
-		"package": "vsce package --no-dependencies",
+		"package": "vsce package --no-dependencies --out vscode-abviewer-$(node -p \"require('./package.json').version\").vsix",
 		"publish": "vsce publish --no-dependencies && ovsx publish --no-dependencies",
 		"vscode:prepublish": "npm run build"
 	},
