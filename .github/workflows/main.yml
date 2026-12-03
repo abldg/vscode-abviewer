@@ -58,7 +58,7 @@ jobs:
           URL_BASE="https://github.com/abldg/vscode-abviewer"
           TAG_PREFIX="v"
           VERSION="$(node -p "require('./package.json').version")"
-          VN="${VERSION}-${GITHUB_RUN_NUMBER}"
+          VN="${VERSION}"
           TAG="${TAG_PREFIX}${VN}"
           ASSET="$(ls *.vsix | head -n 1)"
           TITLE="${NAME} ${VN} Binaries"
